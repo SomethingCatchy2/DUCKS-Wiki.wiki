@@ -30,7 +30,13 @@ This update is based around the removal of Pangin and the addition of a new back
 Murder calculations were updated. 100 on slider probably means 100% die, 0% for the converse effect. 
 New death animation.
 
-### 2.14: Pangin.
+### 2.14: Penguin.
+
+Adds large Penguin that moves around in the same way as ducks, it was shortly removed.
+Due to massive uproar in the community, it was removed. (actually Milo just re-textured it as the moon in 2.15. "It was a joke, the Penguin was simply a joke" -Milo when asked why the Penguin was removed/added )
+
+In response to the 2.14 update:
+> maximumlevelnerd: Please, you must understand! Game 2.15—this game is the only thing that can fix everything! My kids, they don’t make me happy, and home is so bad now. I need Game 2.15 so much, please! It will make everything better, I promise! All the bad stuff will go away, and I will feel okay again. Please, Game 2.15 is my only hope. Please don’t make me wait, I need it now!
 
 ### 2.13
 Most controversial update ever.
@@ -41,7 +47,6 @@ The game is, without doubt, a marvel—equal parts delight and chaos. However, I
 
 > SomethingCatchy: When update 2.14? Why am still in version from middle ages? Why my friends get laser ducks and I get sadness ducks? Also why is animation only when moon is full?
 
-> maximumlevelnerd: Please, you must understand! Game 2.15—this game is the only thing that can fix everything! My kids, they don’t make me happy, and home is so bad now. I need Game 2.15 so much, please! It will make everything better, I promise! All the bad stuff will go away, and I will feel okay again. Please, Game 2.15 is my only hope. Please don’t make me wait, I need it now!
 
 The Official Change log was as follows: 
 * Ducks can be infertile now.
@@ -52,7 +57,7 @@ The Official Change log was as follows:
 ### 2.12
 
 Variants update, adds "Too many (yet not enough)" new types of Ducks. Quote from Milo. (11 new types as of 2.17, official amount for 2.12 is unknown.)
-All Ducks can murder each other now, including children.
+All Ducks can murder each other now, not including children below 60% size.
 Children (young ducks) cannot summon clones.
 
 
