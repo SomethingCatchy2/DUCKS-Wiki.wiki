@@ -17,9 +17,11 @@ Nothing yet is known. Unofficial leak is out.
 Moon officially removed, both of them.
 If there are only 4 ducks, they will not die of old age, nor murder either.
 The Moon + Stars background was replaced by 4 randomly picked gradient backgrounds. 
+Adds the "CatrePillar" who has a 1 in 12 every 14 minute to spawn in. 
+> "It moves across the screen" -Milo when asked what the CatrePillar does.
 
 Official Change log:
-Ducks no longer die if there are under 4 of them. The background now randomly changes
+> Ducks no longer die if there are under 4 of them. The background now randomly changes
 
 ### 2.16: Uhhh...
 Nothing changed in this update, just the name.
@@ -29,6 +31,7 @@ We pretend this is when the moon was removed.
 This update is based around the removal of Pangin and the addition of a new background + moon.
 Murder calculations were updated. 100 on slider probably means 100% die, 0% for the converse effect. 
 New death animation.
+> "No Comment." -Milo when asked his opinion about the 2.15 update.
 
 ### 2.14: Penguin.
 
@@ -46,6 +49,8 @@ The game is, without doubt, a marvel—equal parts delight and chaos. However, I
 > SomethingCatchy: If your children become bored and climb fridge, let them play duck game. I return to update 2.12 for sanity. The new update not for children, to violin. I wants the old 12 now, or I cry.
 
 > SomethingCatchy: When update 2.14? Why am still in version from middle ages? Why my friends get laser ducks and I get sadness ducks? Also why is animation only when moon is full?
+
+
 
 
 The Official Change log was as follows: 
