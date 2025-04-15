@@ -1,0 +1,79 @@
+# Welcome to the DUCKS-Wiki wiki, wiki!
+
+[Link to DUCKS on Scratch](https://scratch.mit.edu/projects/1127748704)
+
+
+### About:
+
+DUCKS! is a scratch game by Milo Monsivais, 9th grade Merit Academy in Springville Utah. Created in 2025, some time in March probably. Or maybe '© Jan 31, 2025' (First release/project creation is 95% confirmed to be Jan 31, 2025)
+
+
+
+
+## Change log:
+
+### 2.17 (polish update)
+Nothing yet is known. Unofficial leak is out.
+Moon officially removed, both of them.
+If there are only 4 ducks, they will not die of old age, nor murder either.
+The Moon + Stars background was replaced by 4 randomly picked gradient backgrounds. 
+
+Official Change log:
+Ducks no longer die if there are under 4 of them. The background now randomly changes
+
+### 2.16: Uhhh...
+Nothing changed in this update, just the name.
+We pretend this is when the moon was removed.
+
+### 2.15: The night sky.
+This update is based around the removal of Pangin and the addition of a new background + moon.
+Murder calculations were updated. 100 on slider probably means 100% die, 0% for the converse effect. 
+New death animation.
+
+### 2.14: Pangin.
+
+### 2.13
+Most controversial update ever.
+> maximumlevelnerd:
+The game is, without doubt, a marvel—equal parts delight and chaos. However, I must politely ask: where is update 2.13 (and whispers of 2.14)? I appear trapped in a bygone era, while others enjoy laser ducks and lunar animations. Unsettling, to say the least. Additionally, the difficulty curve feels like a plate of spaghetti tumbling down a staircase, confusing, messy, and mildly traumatic. And the duck-on-duck violence? Uncouth. Eagerly awaiting resolution (and perhaps a hair regrowth feature)
+
+> SomethingCatchy: If your children become bored and climb fridge, let them play duck game. I return to update 2.12 for sanity. The new update not for children, to violin. I wants the old 12 now, or I cry.
+
+> SomethingCatchy: When update 2.14? Why am still in version from middle ages? Why my friends get laser ducks and I get sadness ducks? Also why is animation only when moon is full?
+
+> maximumlevelnerd: Please, you must understand! Game 2.15—this game is the only thing that can fix everything! My kids, they don’t make me happy, and home is so bad now. I need Game 2.15 so much, please! It will make everything better, I promise! All the bad stuff will go away, and I will feel okay again. Please, Game 2.15 is my only hope. Please don’t make me wait, I need it now!
+
+The Official Change log was as follows: 
+* Ducks can be infertile now.
+* Ducks can have gigantism and dwarfism
+* Ducks are very varitable (Note from Wiki user: I think this refers to the large addition in duck looks.)
+
+
+### 2.12
+
+Variants update, adds "Too many (yet not enough)" new types of Ducks. Quote from Milo. (11 new types as of 2.17, official amount for 2.12 is unknown.)
+All Ducks can murder each other now, including children.
+Children (young ducks) cannot summon clones.
+
+
+Little to no information is known about the versions prior to the 2.0 updated.
+### v 0.2
+
+Population Graph removed (RIP Population Graph).
+ Murder, only mallards can murder other mallards.
+
+### v 0.1
+
+Initial. Adds ducks, as well as everything. 
+Simple version of the game without Ducks being able to die. 
+Overpopulation becomes a performance issue. 
+
+Ducks are added, only two types, mallard (male) and yellow (female)
+* If duck collide with duck, another clone is spawned.
+* Two types/skins/breeds of Ducks. Randomly picked between the two types when a new clone is spawned.
+* Children ducks are smol and grow over time.
+
+Population Graph is added (RIP Population Graph)
+* clones are shown on a blue line graph
+
+
