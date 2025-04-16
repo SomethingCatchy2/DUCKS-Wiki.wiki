@@ -17,6 +17,7 @@ Some official logs have been given, and Milo has given some input. These are the
 
 ## 2.18.3
 
+Probably will be the highly anticipated Fuzzy Duckies update.
 
 ## 2.18.22 *the eastar update*
 > "The eggs have water marks on them" --Milo accidental leaking the update
