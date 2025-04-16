@@ -66,21 +66,28 @@ Official Change log:
 
 ## 2.16: Uhhh...
 Nothing changed in this update, just the name.
+
 We pretend this is when the moon was removed.
 
 ## 2.15: The night sky.
 This update is based around the removal of Pangin and the addition of a new background + moon.
+
 Murder calculations were updated. 100 on slider probably means 100% die, 0% for the converse effect. 
+
 New death animation.
+
 > "No Comment." -Milo when asked his opinion about the 2.15 update.
 
 
 ## 2.14: Penguin.
 
 Adds large Penguin that moves around in the same way as ducks, it was shortly removed.
+
 Due to massive uproar in the community, it was removed. (actually Milo just re-textured it as the moon in 2.15. "It was a joke, the Penguin was simply a joke" -Milo when asked why the Penguin was removed/added )
 
+
 In response to the 2.14 update:
+
 > maximumlevelnerd: Please, you must understand! Game 2.15—this game is the only thing that can fix everything! My kids, they don’t make me happy, and home is so bad now. I need Game 2.15 so much, please! It will make everything better, I promise! All the bad stuff will go away, and I will feel okay again. Please, Game 2.15 is my only hope. Please don’t make me wait, I need it now!
 
 
@@ -95,7 +102,9 @@ The game is, without doubt, a marvel—equal parts delight and chaos. However, I
 
 
 Ducks can be infertile now. (have odds to not summon a clone)
+
 Ducks can have gigantism and dwarfism (have odds to be bigger/smaller)
+
 Ducks are very varitable (We as the comunity have literaly no idea what this refers to. Milo doesn't know either.)
 
 
@@ -103,23 +112,33 @@ Ducks are very varitable (We as the comunity have literaly no idea what this ref
 ## 2.12
 
 Variants update, adds "Too many (yet not enough)" new types of Ducks. Quote from Milo. (11 new types as of 2.17, official amount for 2.12 is unknown.)
+
 All Ducks can murder each other now, not including children below 60% size.
+
 Children (young ducks) cannot summon clones.
 
 
 Little to no information is known about the versions prior to the 2.0 updated.
+
+
 ## v 0.2
 
 Population Graph removed (RIP Population Graph).
+
  Murder, only mallards can murder other mallards.
+
+
 
 ## v 0.1
 
 Initial. Adds ducks, as well as everything. 
+
 Simple version of the game without Ducks being able to die. 
+
 Overpopulation becomes a performance issue. 
 
 Ducks are added, only two types, mallard (male) and yellow (female)
+
 * If duck collide with duck, another clone is spawned.
 * Two types/skins/breeds of Ducks. Randomly picked between the two types when a new clone is spawned.
 * Children ducks are smol and grow over time.
