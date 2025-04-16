@@ -16,10 +16,14 @@ DUCKS! is a scratch game by Milo Monsivais, 9th grade Merit Academy in Springvil
 Some official logs have been given, and Milo has given some input. These are the stuffs we know about the developing of DUCKS!
 
 ## 2.18
+Coot duck species added
+
+
 > "I'm adding another duck species in 2.18" --Milo when asked about the 2.17.3 update content. (Coot duck was added)
 
 > "_I will not be adding lunar cycles or penguins... This... is final._" --Milo after community backlash about moon/penguins removal. 
-Coot duck species added
+
+
 
 ## 2.17.3 (Unoficaly called Menu Update)
 Adds main menu with version number.
@@ -39,6 +43,7 @@ Adds the "CatrePillar" who has a 1 in 12 every 14 minute to spawn in. Ducks go a
 Official Change log:
 > Ducks no longer die if there are under 4 of them. The background now randomly changes
 
+
 ## 2.16: Uhhh...
 Nothing changed in this update, just the name.
 We pretend this is when the moon was removed.
@@ -49,6 +54,7 @@ Murder calculations were updated. 100 on slider probably means 100% die, 0% for 
 New death animation.
 > "No Comment." -Milo when asked his opinion about the 2.15 update.
 
+
 ## 2.14: Penguin.
 
 Adds large Penguin that moves around in the same way as ducks, it was shortly removed.
@@ -56,6 +62,7 @@ Due to massive uproar in the community, it was removed. (actually Milo just re-t
 
 In response to the 2.14 update:
 > maximumlevelnerd: Please, you must understand! Game 2.15—this game is the only thing that can fix everything! My kids, they don’t make me happy, and home is so bad now. I need Game 2.15 so much, please! It will make everything better, I promise! All the bad stuff will go away, and I will feel okay again. Please, Game 2.15 is my only hope. Please don’t make me wait, I need it now!
+
 
 ## 2.13
 Most controversial update ever.
@@ -67,12 +74,10 @@ The game is, without doubt, a marvel—equal parts delight and chaos. However, I
 > SomethingCatchy: When update 2.14? Why am still in version from middle ages? Why my friends get laser ducks and I get sadness ducks? Also why is animation only when moon is full?
 
 
+Ducks can be infertile now. (have odds to not summon a clone)
+Ducks can have gigantism and dwarfism (have odds to be bigger/smaller)
+Ducks are very varitable (We as the comunity have literaly no idea what this refers to. Milo doesn't know either.)
 
-
-The Official Change log was as follows: 
-* Ducks can be infertile now.
-* Ducks can have gigantism and dwarfism
-* Ducks are very varitable (Note from Wiki user: I think this refers to the large addition in duck looks.)
 
 
 ## 2.12
