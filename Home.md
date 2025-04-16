@@ -46,7 +46,6 @@ Adds "dapper duck", a duck veriant with a tophat
 
 
 ## 2.17 (polish update)
-Nothing yet is known. Unofficial leak is out.
 
 Moon officially removed, both of them.
 
