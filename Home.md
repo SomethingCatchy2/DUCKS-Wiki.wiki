@@ -26,7 +26,7 @@ Nothing yet is known. Unofficial leak is out.
 Moon officially removed, both of them.
 If there are only 4 ducks, they will not die of old age, nor murder either.
 The Moon + Stars background was replaced by 4 randomly picked gradient backgrounds. 
-Adds the "CatrePillar" who has a 1 in 12 every 14 minute to spawn in. Ducks go at 5x speed for 15 seconds after eating a CatrePillar.
+Adds the "CatrePillar" who has a 1 in 12 every 14 minute to spawn in. Ducks go at 5x speed for 15 seconds after eating a CatrePillar. CatrePillar just goes to the left of the screen at sits there.
 > "It moves across the screen" -Milo when asked what the CatrePillar does.
 
 Official Change log:
