@@ -20,7 +20,9 @@ Some official logs have been given, and Milo has given some input. These are the
 
 ## 2.18.22 *the eastar update*
 > "The eggs have water marks on them" --Milo accidental leaking the update
+
 This update adds eater eggs
+
 > "They just sit there" --Milo when asked about what the eastar update eggs do.
 
 ## 2.18
@@ -34,18 +36,28 @@ Coot duck species added
 
 
 ## 2.17.3 (Unoficaly called Menu Update)
+
 Adds main menu with version number.
+
 Adds "dapper duck", a duck veriant with a tophat 
+
 > SomethingCatchy: I find myself overwhelmed with delight. The ambiance, the chaos—divine. Might I request a top hat cosmetic for the ducks? Purely for thematic consistency, of course.
 
 
 
 ## 2.17 (polish update)
 Nothing yet is known. Unofficial leak is out.
+
 Moon officially removed, both of them.
+
 If there are only 4 ducks, they will not die of old age, nor murder either.
+
 The Moon + Stars background was replaced by 4 randomly picked gradient backgrounds. 
-Adds the "CatrePillar" who has a 1 in 12 every 14 minute to spawn in. Ducks go at 5x speed for 15 seconds after eating a CatrePillar. CatrePillar just goes to the left of the screen at sits there.
+
+Adds the "CatrePillar" who has a 1 in 12 every 14 minute to spawn in. Ducks go at 5x speed for 15 seconds after eating a CatrePillar.
+ 
+CatrePillar just goes to the left of the screen at sits there.
+
 > "It moves across the screen" -Milo when asked what the CatrePillar does.
 
 Official Change log:
