@@ -15,9 +15,13 @@ DUCKS! is a scratch game by Milo Monsivais, 9th grade Merit Academy in Springvil
 ### Change log:
 Some official logs have been given, and Milo has given some input. These are the stuffs we know about the developing of DUCKS!
 
-# 2.9.18.22 *the eastar update*
-> "The eggs have water marks on them" --Milo accidental leaking the update
+## 2.9.18.22
 
+
+## 2.18.22 *the eastar update*
+> "The eggs have water marks on them" --Milo accidental leaking the update
+This update adds eater eggs
+> "They just sit there" --Milo when asked about what the eastar update eggs do.
 
 ## 2.18
 Coot duck species added
