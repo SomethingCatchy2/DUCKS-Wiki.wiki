@@ -15,10 +15,15 @@ DUCKS! is a scratch game by Milo Monsivais, 9th grade Merit Academy in Springvil
 ### Change log:
 Some official logs have been given, and Milo has given some input. These are the stuffs we know about the developing of DUCKS!
 
+## 2.18
+> "I'm adding another duck species in 2.18" Milo when asked about the 2.17.3 update content.
+
 ## 2.17.3 (Unoficaly called Menu Update)
 Adds main menu with version number.
 Adds "dapper duck", a duck veriant with a tophat 
 > SomethingCatchy: I find myself overwhelmed with delight. The ambiance, the chaos—divine. Might I request a top hat cosmetic for the ducks? Purely for thematic consistency, of course.
+Milo has stated this update will include some more duck types.
+
 
 
 ## 2.17 (polish update)
