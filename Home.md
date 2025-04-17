@@ -7,7 +7,7 @@
 
 > "Its black... no don't write that down. Why is my full name on here? Can I make a request to have that removed. Why is all my information on here?!" --Milo when asked his thinking on the Wiki.
 
-DUCKS! is a scratch game by Milo, 9th grade Merit Academy in Springville Utah. Created in 2025, some time in March probably. Or maybe '© Jan 31, 2025' (First release/project creation is 95% confirmed to be Jan 31, 2025)
+DUCKS! is a scratch game by Milo Taper Phate, 9th grade Merit Academy in Springville Utah. Created in 2025, some time in March probably. Or maybe '© Jan 31, 2025' (First release/project creation is 95% confirmed to be Jan 31, 2025)
 
 
 
