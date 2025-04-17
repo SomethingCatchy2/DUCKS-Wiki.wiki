@@ -15,12 +15,27 @@ DUCKS! is a scratch game by Milo Monsivais, 9th grade Merit Academy in Springvil
 ### Change log:
 Some official logs have been given, and Milo has given some input. These are the stuffs we know about the developing of DUCKS!
 
-## 2.18.3
+## 2.20 (2.20.1)
+The 'modding' support update! You are now able to make ducks that will be added as 'addons'
+Addons can be enabled before you start the game. 
+First item on the addon list was -Brambleheart-'s Demon duck.
+2.20.1 adds -Brambleheart-'s Earth duck.
 
-Probably will be the highly anticipated Fuzzy Duckies update.
-This version is out, but we don't have the change log
+## 2.19.1
+
+Adds new duck types: Black Scoter, Barrow Golden-Eye, Black-bellied Whistler, and Blue-Winged Teal.
+
+## 2.19
+
+Added fuzzy duckling sprite. 
+Bugfixes: females no longer die when there are less than four total ducks
+
+
+## 2.18.3
+No more eastar update. 
 
 ## 2.18.22 *the eastar update*
+
 > "The eggs have water marks on them" --Milo accidental leaking the update
 
 This update adds eater eggs
