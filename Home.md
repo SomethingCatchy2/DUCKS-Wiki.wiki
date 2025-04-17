@@ -5,6 +5,8 @@
 
 ### About:
 
+> "Its black... no don't write that down." --Milo when asked his thinking on the Wiki.
+
 DUCKS! is a scratch game by Milo Monsivais, 9th grade Merit Academy in Springville Utah. Created in 2025, some time in March probably. Or maybe '© Jan 31, 2025' (First release/project creation is 95% confirmed to be Jan 31, 2025)
 
 
