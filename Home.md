@@ -21,26 +21,29 @@ Some official logs have been given, and Milo has given some input. These are the
 The stop abandaning your family for DUCKS update.
 Human added 
 2 new addons, added
-* Sonic Duck, inspired by "Joss"
-
-Leaves a trial of sonic behind, they never are erased. Their speed can be affected by CatarPillar, and they have seemingly unrelated methods of spawning. They look real funny in turbo mode.
+* Sonic Duck, inspired by "Joss" Leaves a trial of sonic behind, they never are erased. Their speed can be affected by CatarPillar, and they have seemingly unrelated methods of spawning. They look real funny in turbo mode.
 
 * 5hr Energy, inspired by "Joss" 
 As to what these duckies are, I have not the fainest idea. Is 5hr energy even a duck? Or a CatarPillar mod?
+
+
 ## 2.20 (2.20.1)
 The 'modding' support update! You are now able to make ducks that will be added as 'addons'
 Addons can be enabled before you start the game. 
 First item on the addon list was -Brambleheart-'s Demon duck.
 2.20.1 adds -Brambleheart-'s Earth duck.
 
+
 ## 2.19.1
 
 Adds new duck types: Black Scoter, Barrow Golden-Eye, Black-bellied Whistler, and Blue-Winged Teal.
+
 
 ## 2.19
 
 Added fuzzy duckling sprite. 
 Bugfixes: females no longer die when there are less than four total ducks
+
 
 
 ## 2.18.3
@@ -54,6 +57,7 @@ This update adds eater eggs
 
 > "They just sit there" --Milo when asked about what the eastar update eggs do.
 
+
 ## 2.18
 Coot duck species added
 
@@ -64,6 +68,7 @@ Coot duck species added
 
 
 
+
 ## 2.17.3 (Unoficaly called Menu Update)
 
 Adds main menu with version number.
@@ -71,6 +76,7 @@ Adds main menu with version number.
 Adds "dapper duck", a duck veriant with a tophat 
 
 > SomethingCatchy: I find myself overwhelmed with delight. The ambiance, the chaos—divine. Might I request a top hat cosmetic for the ducks? Purely for thematic consistency, of course.
+
 
 
 
@@ -92,6 +98,7 @@ Official Change log:
 > Ducks no longer die if there are under 4 of them. The background now randomly changes
 
 
+
 ## 2.16: Uhhh...
 Nothing changed in this update, just the name.
 
@@ -107,6 +114,7 @@ New death animation.
 > "No Comment." -Milo when asked his opinion about the 2.15 update.
 
 
+
 ## 2.14: Penguin.
 
 Adds large Penguin that moves around in the same way as ducks, it was shortly removed.
@@ -117,6 +125,7 @@ Due to massive uproar in the community, it was removed. (actually Milo just re-t
 In response to the 2.14 update:
 
 > maximumlevelnerd: Please, you must understand! Game 2.15—this game is the only thing that can fix everything! My kids, they don’t make me happy, and home is so bad now. I need Game 2.15 so much, please! It will make everything better, I promise! All the bad stuff will go away, and I will feel okay again. Please, Game 2.15 is my only hope. Please don’t make me wait, I need it now!
+
 
 
 ## 2.13
@@ -137,6 +146,7 @@ Ducks are very varitable (We as the comunity have literaly no idea what this ref
 
 
 
+
 ## 2.12
 
 Variants update, adds "Too many (yet not enough)" new types of Ducks. Quote from Milo. (11 new types as of 2.17, official amount for 2.12 is unknown.)
@@ -149,11 +159,13 @@ Children (young ducks) cannot summon clones.
 Little to no information is known about the versions prior to the 2.0 updated.
 
 
+
 ## v 0.2
 
 Population Graph removed (RIP Population Graph).
 
  Murder, only mallards can murder other mallards.
+
 
 
 
