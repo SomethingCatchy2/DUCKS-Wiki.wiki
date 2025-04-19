@@ -12,10 +12,10 @@ But you might think "Won't this make it so Milo can't find the remix?". You woul
 
 ## Officialy added Addons
 
-Demon Duck, Made by -BrambleHeart-
-Earth Duck, Made by -BrambleHeart-
-Sonic Duck, Inspired by "Joss"
-5hr Energy, Inspired by "Joss"
+* Demon Duck, Made by -BrambleHeart-
+* Earth Duck, Made by -BrambleHeart-
+* Sonic Duck, Inspired by "Joss"
+* 5hr Energy, Inspired by "Joss"
 
 ## Planed addons
 > Using my all powerful smellavision, i will add the comprehensive "[REJECTED FEATURES](https://scratch.mit.edu/projects/1163668022/)" addon to V.3
