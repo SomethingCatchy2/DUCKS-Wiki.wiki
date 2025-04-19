@@ -14,9 +14,19 @@ DUCKS! is a scratch game by Milo Taper Phate, 9th grade Merit Academy in Springv
 
 ***
 
-### Change log:
+### Change log | CHANGELEG:
 Some official logs have been given, and Milo has given some input. These are the stuffs we know about the developing of DUCKS!
 
+## 2.20.2.20
+The stop abandaning your family for DUCKS update.
+Human added 
+2 new addons, added
+*Sonic Duck, inspired by "Joss"
+
+Leaves a trial of sonic behind, they never are erased. Their speed can be affected by CatarPillar, and they have seemingly unrelated methods of spawning. They look real funny in turbo mode.
+
+*5hr Energy, inspired by "Joss" 
+As to what these duckies are, I have not the fainest idea. Is 5hr energy even a duck? Or a CatarPillar mod?
 ## 2.20 (2.20.1)
 The 'modding' support update! You are now able to make ducks that will be added as 'addons'
 Addons can be enabled before you start the game. 
