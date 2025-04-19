@@ -17,7 +17,7 @@ DUCKS! is a scratch game by Milo Taper Phate, 9th grade Merit Academy in Springv
 ### Change log | CHANGELEG:
 Some official logs have been given, and Milo has given some input. These are the stuffs we know about the developing of DUCKS!
 
-## 2.20.2.20
+## 2.20.2.20 (Note the ingame version number is still 2.20.2)
 The stop abandaning your family for DUCKS update.
 Human added 
 2 new addons, added
