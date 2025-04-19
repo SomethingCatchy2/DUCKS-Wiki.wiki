@@ -1,4 +1,6 @@
 DUCKS! Wiki
+https://github.com/SomethingCatchy2/DUCKS-Wiki/wiki
+
 Play DUCKS!
 https://scratch.mit.edu/projects/1127748704
 
