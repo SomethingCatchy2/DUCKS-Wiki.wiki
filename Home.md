@@ -26,6 +26,8 @@ Human added
 * 5hr Energy, inspired by "Joss" 
 As to what these duckies are, I have not the fainest idea. Is 5hr energy even a duck? Or a CatarPillar mod?
 
+Official Change Leg:
+> added human, it cannot breed with ducks. also stop abandoning your families to play this game
 
 ## 2.20 (2.20.1)
 The 'modding' support update! You are now able to make ducks that will be added as 'addons'
