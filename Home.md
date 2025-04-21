@@ -20,8 +20,11 @@ Some official logs have been given, and Milo has given some input. These are the
 
 ## V.3(.1)
 Duck Coins Added, (Can be used in shop, acquired when new ducks clones are spawned.)
+
 In-Game shop added, (Spend you Duck Coins to buy: Seeds, Break Crumbs, Dirt, Collar, Fake CattarPillar, and UHHH)
+
 UHH is not up for purchase. 
+
 The first CatarPillar of the game is always guaranteed to spawn. Ever 14 seconds, one out of 12 for all the subsequent CatarPillar.
 
 > "Cartar Pillar is the official pronunciation of CatarPillar." --Milo's statement about CatarPillar
