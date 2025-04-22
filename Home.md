@@ -20,7 +20,13 @@ Some official logs have been given, and Milo has given some input. These are the
 
 
 ## V.3(.1, .2, .3, .4, .5)
-.5 leak, fix for CatarPillar not spawning on main menu.
+
+Fix for CatarPillar not spawning on main menu.
+
+CatarPillar begs for its life in the popup speech bubble.
+
+Moved 2 of the stats down so that the user doesn't lose their duck under the stats.
+
 Duck Coins Added, (Can be used in shop, acquired when new ducks clones are spawned.)
 
 In-Game shop added, (Spend you Duck Coins to buy: Seeds, Bread Crumbs, Dirt, Collar, Fake CattarPillar, and UHHH)
