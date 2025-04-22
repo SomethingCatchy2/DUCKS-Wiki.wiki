@@ -9,7 +9,8 @@
 
 DUCKS! is a scratch game by Milo Tritaperphate, 9th grade Merit Academy in Springville Utah. Created in 2025, some time in March probably. Or maybe '© Jan 31, 2025' (First release/project creation is 95% confirmed to be Jan 31, 2025)
 
-
+Note: Wiki maintainers have no rights. 
+>[Milo_worst](https://scratch.mit.edu/users/Milo_worst) Said: [@SomethingCatchy](https://scratch.mit.edu/users/SomethingCatchy) As the wiki devs of this "game" [@minfou](https://scratch.mit.edu/users/minfou) I think we deserve more rights cuh
 
 
 ***
@@ -24,29 +25,27 @@ Duck Coins Added, (Can be used in shop, acquired when new ducks clones are spawn
 
 In-Game shop added, (Spend you Duck Coins to buy: Seeds, Bread Crumbs, Dirt, Collar, Fake CattarPillar, and UHHH)
 
-You can trade Male ducks for Female ones, the converse is true also.
+* You can trade Male ducks for Female ones, the converse is true also.
 
-Seeds make the Ducks walk towards you.
+* Seeds make the Ducks walk towards you.
 
-Collars are meant to keep your duck from dying, thus forth you can have a pet duck. Posh/Dapper/Posher ducks can still murder Collared ducks.
+* Collars are meant to keep your duck from dying, thus forth you can have a pet duck. Posh/Dapper/Posher ducks can still murder Collared ducks.
+* UHH is not up for purchase. and was removed.
 
-Breadcrumbs do nothing at the moment
+* Breadcrumbs do nothing at the moment
 
 > "Nothing yet, but you can hold them [breadcrumbs] if you want to. ... I just had the best idea " --Milo when asked what breadcrumbs do. He did not elaborate further on what his great idea was.
 
 
-UHH is not up for purchase. 
-
-UHH was removed. (.3?)
-
 New addon, completely original posh duck re-texture, by SillyStetterMan.
 
-Ducks now have a hover message. Males will say "Male   " and Females "Female"
+Ducks now have a hover message. Males will say "Male   " and Females "Female".
 
 The first CatarPillar of the game is always guaranteed to spawn. Every 14 seconds, one out of 12 for all the subsequent CatarPillar.
 
 > "Cartar Pillar is the official pronunciation of CatarPillar." --Milo's statement about CatarPillar
 
+There were a few bug fixes not explained.
 
 > Official Changes "v.3.4: the "V" in the version number is now lowercase.
 added a duck addon made by @sillystettlerman
