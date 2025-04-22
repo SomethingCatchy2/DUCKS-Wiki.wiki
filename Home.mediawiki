@@ -18,18 +18,40 @@ DUCKS! is a scratch game by Milo Tritaperphate, 9th grade Merit Academy in Sprin
 Some official logs have been given, and Milo has given some input. These are the stuffs we know about the developing of DUCKS!
 
 
-## V.3(.1)
+## V.3(.1, .2, .3, .4, .5)
+.5 leak, fix for CatarPillar not spawning on main menu.
 Duck Coins Added, (Can be used in shop, acquired when new ducks clones are spawned.)
 
-In-Game shop added, (Spend you Duck Coins to buy: Seeds, Break Crumbs, Dirt, Collar, Fake CattarPillar, and UHHH)
+In-Game shop added, (Spend you Duck Coins to buy: Seeds, Bread Crumbs, Dirt, Collar, Fake CattarPillar, and UHHH)
+
+You can trade Male ducks for Female ones, the converse is true also.
+
+Seeds make the Ducks walk towards you.
+
+Collars are meant to keep your duck from dying, thus forth you can have a pet duck. Posh/Dapper/Posher ducks can still murder Collared ducks.
+
+Breadcrumbs do nothing at the moment
+
+> "Nothing yet, but you can hold them [breadcrumbs] if you want to. ... I just had the best idea " --Milo when asked what breadcrumbs do. He did not elaborate further on what his great idea was.
+
 
 UHH is not up for purchase. 
 
-The first CatarPillar of the game is always guaranteed to spawn. Ever 14 seconds, one out of 12 for all the subsequent CatarPillar.
+UHH was removed. (.3?)
+
+New addon, completely original posh duck re-texture, by SillyStetterMan.
+
+Ducks now have a hover message. Males will say "Male   " and Females "Female"
+
+The first CatarPillar of the game is always guaranteed to spawn. Every 14 seconds, one out of 12 for all the subsequent CatarPillar.
 
 > "Cartar Pillar is the official pronunciation of CatarPillar." --Milo's statement about CatarPillar
 
 
+> Official Changes "v.3.4: the "V" in the version number is now lowercase.
+added a duck addon made by @sillystettlerman
+SO. MANY. BUGFIXES.
+"please do not try to buy female or male ducks its really unstable and I'm going to cry." -Milo"
 
 
 
