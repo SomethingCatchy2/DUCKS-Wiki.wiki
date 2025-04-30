@@ -1,0 +1,1 @@
+![BaldingAmericanWgeon.svg](https://github.com/SomethingCatchy2/DUCKS-Wiki/blob/main/BaldingAmericanWgeon.svg)
