@@ -1,3 +1,5 @@
+Some sprites from DUCKS!
+
 BaldingAmericanWgeon.svg: ![BaldingAmericanWgeon.svg](https://github.com/SomethingCatchy2/DUCKS-Wiki/blob/main/BaldingAmericanWgeon.svg)  
 BaldingBarrowGoldeneye_male.svg: ![BaldingBarrowGoldeneye_male.svg](https://github.com/SomethingCatchy2/DUCKS-Wiki/blob/main/BaldingBarrowGoldeneye_male.svg)  
 BaldingBlackBelliedWhistling_male.svg: ![BaldingBlackBelliedWhistling_male.svg](https://github.com/SomethingCatchy2/DUCKS-Wiki/blob/main/BaldingBlackBelliedWhistling_male.svg)  
