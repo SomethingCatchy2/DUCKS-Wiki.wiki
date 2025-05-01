@@ -8,7 +8,7 @@
 [https://scratch.mit.edu/projects/1127748704 Link to DUCKS on Scratch]
 
 === About: ===
-
+<img src="https://github.com/SomethingCatchy2/DUCKS-Wiki/raw/main/mallard_duck.svg" alt="mallard_duck.svg">
 <blockquote>"Its black... no don't write that down. Why is my full name on here? Can I make a request to have that removed. Why is all my information on here?!" --Milo when asked his thinking on the Wiki.</blockquote>
 
 DUCKS! is a scratch game by Milo Tritaperphate, 9th grade Merit Academy in Springville Utah. Created in 2025, some time in March probably. Or maybe '© Jan 31, 2025' (First release/project creation is 95% confirmed to be Jan 31, 2025) Part of the Smellavision Incorperated.
