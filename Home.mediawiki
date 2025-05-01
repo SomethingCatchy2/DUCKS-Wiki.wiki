@@ -17,7 +17,7 @@ DUCKS! is a scratch game by Milo Tritaperphate, 9th grade Merit Academy in Sprin
 
 
 = Historical Events =
-
+<img src="https://github.com/SomethingCatchy2/DUCKS-Wiki/raw/main/BarrowGoldeneye_male.svg" alt="BarrowGoldeneye_male.svg">
 === The Great Invasion ===
 On Sunday the 20th of April, 20 20s of 5, ''The Invasion began.''
 Milo logged into scratch from the [https://scratch.mit.edu/users/CakeyCloud237/ first alt account]. At first the other users of the DUCKS! game thought the alt was a new user,
@@ -61,7 +61,7 @@ Some official logs have been given, and Milo has given some input. These are the
 Fix for CatarPillar not spawning on main menu.
 
 CatarPillar begs for its life in the popup speech bubble.
-
+<img src="https://raw.githubusercontent.com/SomethingCatchy2/DUCKS-Wiki/57075505536df2085ab9aa0fc60fab7c98b15952/Catar2.svg">
 Moved 2 of the stats down so that the user doesn't lose their duck under the stats.
 
 Duck Coins Added, (Can be used in shop, acquired when new ducks clones are spawned.)
