@@ -4,7 +4,9 @@
 {{AfC topic|media}}
 {{AfC submission|||ts=20250423175528|u=Somethingcatchy2|ns=118}}
 
-<iframe src="https://scratch.mit.edu/projects/1127748704/embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+
+<iframe src="https://turbowarp.org/1127748704/embed" allowtransparency="true" width="485" height="402" frameborder="0" scrolling="no" allowfullscreen></iframe>
+
 = Welcome to the DUCKS-Wiki wiki, wiki! =
 [https://scratch.mit.edu/projects/1127748704 Link to DUCKS on Scratch]
 
