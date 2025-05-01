@@ -97,6 +97,8 @@ The stop abandaning your family for DUCKS update.
 2 new addons, added:
 
 * '''Sonic Duck''', inspired by "Joss" – Leaves a trial of sonic behind, they never are erased. Their speed can be affected by CatarPillar, and they have seemingly unrelated methods of spawning. They look real funny in turbo mode.
+<div id="js-global-screen-reader-notice" class="sr-only mt-n1" aria-live="polite" aria-atomic="true">DUCKS-Wiki/Sonic_Duck.svg at main · SomethingCatchy2/DUCKS-Wiki</div>
+
 * '''5hr Energy''', inspired by "Joss" – As to what these duckies are, I have not the fainest idea. Is 5hr energy even a duck? Or a CatarPillar mod?
 
 <blockquote>Official Change Leg:  
