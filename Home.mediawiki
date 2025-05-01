@@ -61,7 +61,9 @@ Some official logs have been given, and Milo has given some input. These are the
 Fix for CatarPillar not spawning on main menu.
 
 CatarPillar begs for its life in the popup speech bubble.
+
 <img src="https://raw.githubusercontent.com/SomethingCatchy2/DUCKS-Wiki/57075505536df2085ab9aa0fc60fab7c98b15952/Catar2.svg">
+
 Moved 2 of the stats down so that the user doesn't lose their duck under the stats.
 
 Duck Coins Added, (Can be used in shop, acquired when new ducks clones are spawned.)
@@ -71,10 +73,15 @@ In-Game shop added, (Spend you Duck Coins to buy: Seeds, Bread Crumbs, Dirt, Col
 * You can trade Male ducks for Female ones, the converse is true also.
 * Seeds make the Ducks walk towards you.
 * Collars are meant to keep your duck from dying, thus forth you can have a pet duck. Posh/Dapper/Posher ducks can still murder Collared ducks.
+
+<img src="https://raw.githubusercontent.com/SomethingCatchy2/DUCKS-Wiki/57075505536df2085ab9aa0fc60fab7c98b15952/posher_duck.svg">
+
 * UHH is not up for purchase. and was removed.
 * Breadcrumbs do nothing at the moment
 
 <blockquote>"Nothing yet, but you can hold them [breadcrumbs] if you want to. ... I just had the best idea " --Milo when asked what breadcrumbs do. He did not elaborate further on what his great idea was.</blockquote>New addon, completely original posh duck re-texture, by SillyStetterMan.
+
+
 
 The dysfunctional ones got removed.
 
