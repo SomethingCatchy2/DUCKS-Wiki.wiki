@@ -3,8 +3,9 @@
 {{Draft topics|media|stem}}
 {{AfC topic|media}}
 {{AfC submission|||ts=20250423175528|u=Somethingcatchy2|ns=118}}
-= Welcome to the DUCKS-Wiki wiki, wiki! =
 
+<img alt="Screenshot 2025-05-01 11.02.54 AM.png" src="https://github.com/SomethingCatchy2/DUCKS-Wiki/blob/main/Screenshot%202025-05-01%2011.02.54%20AM.png?raw=true" data-hpc="true" class="Box-sc-g0xbh4-0 fzFXnm">
+= Welcome to the DUCKS-Wiki wiki, wiki! =
 [https://scratch.mit.edu/projects/1127748704 Link to DUCKS on Scratch]
 
 === About: ===
