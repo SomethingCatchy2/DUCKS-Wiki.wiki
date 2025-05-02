@@ -115,6 +115,8 @@ Addons can be enabled before you start the game.
 First item on the addon list was -Brambleheart-'s Demon duck.  
 2.20.1 adds -Brambleheart-'s Earth duck.
 
+Tools have been made to simplify the duck modding ordeal (not paid advertisement): https://scratch.mit.edu/projects/1163118042/
+
 == 2.19.1 ==
 
 Adds new duck types: Black Scoter, Barrow Golden-Eye, Black-bellied Whistler, and Blue-Winged Teal.
