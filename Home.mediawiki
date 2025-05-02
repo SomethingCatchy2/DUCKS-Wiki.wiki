@@ -172,6 +172,8 @@ Ducks no longer die if there are under 4 of them. The background now randomly ch
 Nothing changed in this update, just the name.  
 We pretend this is when the moon was removed.
 
+<img src="https://raw.githubusercontent.com/SomethingCatchy2/DUCKS-Wiki/7b1aa8bb131a0c84c69054071ef7856c8b6fa12b/All%20Special%20Ducks%20Types.svg">
+
 == 2.15: The night sky. ==
 
 This update is based around the removal of Pangin and the addition of a new background + moon.  
