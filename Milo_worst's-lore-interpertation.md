@@ -2,6 +2,9 @@
 
 > this is all written by Joshua C. This has not been confirmed canonical by the Trilobite. This isn't a part of the canon Wiki. (confirmation or rejection it awaiting Milo's word) Also this is very violent, not at all reflecting the game's or Wiki's intents.
 
+> "I got the new 7090 graphics card!! 7090 graphics card!! From the year... in the year 2096 the 2070 graphics card!!" --Milo, randomly
+
+> "The Josh lore is not canon... (probably)" --Milo confusing quotes 
 
 
 
