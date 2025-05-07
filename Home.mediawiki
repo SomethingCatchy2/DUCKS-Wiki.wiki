@@ -64,6 +64,7 @@ Some official logs have been given, and Milo has given some input. These are the
 == V.4 [Waterfowl Update]==
 
 New large version! 
+Ducks have names now, see the document to see all 600. There are a few hidden names that you can't find in the doc. All the names start with J.
 
 Goose, probably. We think goose it added, but no one has seen it yet.
 
