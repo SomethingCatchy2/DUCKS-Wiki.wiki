@@ -1,4 +1,11 @@
-# Disclaimer, this is all written by Joshua C. This has not been confirmed canonical by the Trilobite. This isn't a part of the canon Wiki. (confirmation or rejection it awaiting Milo's word) Also this is very violent, not at all reflecting the game's or Wiki's intents.
+# Disclaimer, 
+
+> this is all written by Joshua C. This has not been confirmed canonical by the Trilobite. This isn't a part of the canon Wiki. (confirmation or rejection it awaiting Milo's word) Also this is very violent, not at all reflecting the game's or Wiki's intents.
+
+
+
+
+---
 
 MILO/MINFOU/MILO FAMILY LORE
 
