@@ -61,8 +61,25 @@ This event lead to Somethingcatchy being stupid and reporting the project. That 
 
 Some official logs have been given, and Milo has given some input. These are the stuffs we know about the developing of DUCKS!
 
+== V.4 [Waterfowl Update]==
 
-== V.3(.1, .2, .3, .4, .5 (polish update 2), .6) ==
+New large version! 
+
+Goose, probably. We think goose it added, but no one has seen it yet.
+
+Adds more/fixed addons, Rainbow Duck (by Lucy ), Sonic, Five hour energy, Fire ducks (Smellavision), Tamagatchi (indev), Human Duck, PainGoo, Mecha Duck (Rejected Feature).
+
+Added modpacks (official Smellavision is the only one right now.)
+
+
+
+== V.3(.1, .2, .3, .4, .5 (polish update 2), .6, .8) ==
+
+Adds the Balding expansion pack. 
+
+Added show and hide stats button
+
+Shop button now is slightly seethrough until hovered
 
 Fix for CatarPillar not spawning on main menu.
 
