@@ -31,3 +31,21 @@ This we atribute to a few users deciding, you know, this simple game about wiggl
 Some people didn't agree with the way the lore was going:
 
 > "AAAAAAAAAAAAAAA! I come back after a vacation and the comments section has devolved into chaos? Why is there lore? 10/10 most toxic community. I want to ducks in peace and not get nonsensical comment updates about hats and fridges! Shame on you [@Milo_worst](https://scratch.mit.edu/users/Milo_worst), [@SomethingCatchy](https://scratch.mit.edu/users/SomethingCatchy), [@bald_minfou](https://scratch.mit.edu/users/bald_minfou), [@Milo-son](https://scratch.mit.edu/users/Milo-son), [@TheTRUEmilo](https://scratch.mit.edu/users/TheTRUEmilo), [@milo-grandchild](https://scratch.mit.edu/users/milo-grandchild), and [@MinFou](https://scratch.mit.edu/users/MinFou). Absolutely despicable."
+
+Now you may think, this isn't lore, this is history...
+
+`
+First, _doug_. Second, I am getting to it!
+`
+
+Milo Lore... Not about the Alts. This lore looks at the Invocation instead.
+
+What is the Invocation? You may ask... wasn't it mentioned by the crazy sounding quote?
+
+`
+Yes it was mentioned!
+Let me explain, in the SomethingCatchy2 not scratch lore the Invocation is an event where in some one 'hits the griddy' and other person says 'uhhhhg, fine, I'll help you'
+
+I decided to use the name here as well, because its cool... to yeah.
+`
+
